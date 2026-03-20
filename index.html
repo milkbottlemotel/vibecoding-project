@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>Recipe Generator</h1>
+        <p class="subtitle">Type ingredients or a dish idea, then generate a sample recipe.</p>
+      </header>
+
+      <section class="panel" aria-label="Recipe input">
+        <label class="label" for="ideaInput">Ingredients or dish idea</label>
+        <div class="row">
+          <input
+            id="ideaInput"
+            class="input"
+            type="text"
+            placeholder="e.g., chicken, rice, broccoli or 'taco night'"
+            autocomplete="off"
+          />
+          <button id="generateBtn" class="button" type="button">Generate Recipe</button>
+        </div>
+        <p class="hint">Tip: Use commas for ingredients. Example: <span class="mono">tomato, pasta, garlic</span></p>
+      </section>
+
+      <section class="panel" aria-label="Generated recipe">
+        <div id="recipeOutput" class="recipe" aria-live="polite">
+          <p class="placeholder">Your recipe will appear here.</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Beginner-friendly demo. No APIs used.</p>
+      </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
